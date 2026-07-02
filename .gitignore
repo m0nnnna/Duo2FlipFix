@@ -1,0 +1,15 @@
+# Build output
+build/
+
+# Signing key — never publish; generate your own (see build.sh header)
+*.keystore
+*.jks
+
+# Third-party binaries not redistributed here
+Vector-LSPosed.zip
+*.zip
+
+# Local tooling / OS cruft
+*.idsig
+.DS_Store
+Thumbs.db

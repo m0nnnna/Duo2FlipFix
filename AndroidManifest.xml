@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.duo2.flipfix"
+    android:versionCode="1"
+    android:versionName="1.0">
+
+    <uses-sdk android:minSdkVersion="30" android:targetSdkVersion="32" />
+
+    <application
+        android:label="Duo2 Flip Fix"
+        android:hasCode="true">
+        <meta-data android:name="xposedmodule" android:value="true" />
+        <meta-data android:name="xposeddescription"
+            android:value="Suppresses false low-confidence flip postures on Surface Duo 2 (stops upright killing a screen)." />
+        <meta-data android:name="xposedminversion" android:value="53" />
+        <meta-data android:name="xposedscope" android:value="com.microsoft.surface.shell" />
+    </application>
+</manifest>
